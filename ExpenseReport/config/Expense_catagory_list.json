@@ -1,0 +1,29 @@
+[
+    {
+        "name": "Food"
+    },
+    {
+        "name": "Transport"
+    },
+    {
+        "name": "Health"
+    },
+    {
+        "name": "Utilities"
+    },
+    {
+        "name": "Housing"
+    },
+    {
+        "name": "Education"
+    },
+    {
+        "name": "Entertainment"
+    },
+    {
+        "name": "Shopping"
+    },
+    {
+        "name": "Other"
+    }
+]

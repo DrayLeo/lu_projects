@@ -1,0 +1,47 @@
+[
+    {
+        "command": "Help",
+        "description": "Display available commands.",
+        "usage": "Enter Help at any input prompt."
+    },
+    {
+        "command": "Home",
+        "description": "Return to the main menu without saving unfinished entries.",
+        "usage": "Enter Home at any input prompt."
+    },
+    {
+        "command": "View",
+        "description": "Redraw the current expense report.",
+        "usage": "With a report open, enter View at the command prompt."
+    },
+    {
+        "command": "Exit",
+        "description": "Close the application.",
+        "usage": "Enter Exit at any input prompt."
+    },
+    {
+        "command": "Append",
+        "description": "Add expenses to the current report.",
+        "usage": "With a report open, enter Append and choose how many expenses to add."
+    },
+    {
+        "command": "Search",
+        "description": "Find expenses by description or category.",
+        "usage": "With a report open, enter Search at the command prompt, then enter a keyword."
+    },
+    {
+        "command": "Group",
+        "description": "Display spending totals by category, highest first.",
+        "usage": "With a report open, enter Group at the command prompt."
+    },
+    {
+        "command": "MthFlt",
+        "description": "Display expenses from the current month.",
+        "usage": "With a report open, enter MthFlt at the command prompt."
+    },
+    {
+        "command": "Genrpt",
+        "description": "Display a spending summary and save it to expense_report.txt.",
+        "usage": "With a report open, enter Genrpt at the command prompt."
+    }
+]
