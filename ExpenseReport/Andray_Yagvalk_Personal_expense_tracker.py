@@ -2,7 +2,6 @@
 # Program: Personal Expense Tracker
 # Course: Programming Fundamentals - Week 4
 # Author: Andray Yagvalk
-# Date: December 4, 2026
 # Level attempted: Base and Intermediate (first stage)
 #
 # Description: A menu-driven application for creating and loading expense
