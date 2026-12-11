@@ -1,0 +1,59 @@
+{
+    "name": "Movie Collection",
+    "movies": [
+        {
+            "title": "WALL-E",
+            "year": 2008,
+            "genres": [
+                "Animation",
+                "Sci-Fi"
+            ],
+            "rating": 8.4
+        },
+        {
+            "title": "Black Beauty",
+            "year": 1994,
+            "genres": [
+                "Drama",
+                "Family"
+            ],
+            "rating": 6.6
+        },
+        {
+            "title": "The Wild Robot",
+            "year": 2024,
+            "genres": [
+                "Animation",
+                "Adventure"
+            ],
+            "rating": 8.2
+        },
+        {
+            "title": "Gladiator",
+            "year": 2000,
+            "genres": [
+                "Action",
+                "Drama"
+            ],
+            "rating": 8.5
+        },
+        {
+            "title": "Me Before You",
+            "year": 2016,
+            "genres": [
+                "Drama",
+                "Romance"
+            ],
+            "rating": 7.4
+        },
+        {
+            "title": "Man of Steel",
+            "year": 2013,
+            "genres": [
+                "Action",
+                "Sci-Fi"
+            ],
+            "rating": 7.5
+        }
+    ]
+}

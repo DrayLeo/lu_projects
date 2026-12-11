@@ -1,0 +1,15 @@
+[
+    {"command": "Help", "description": "Display the command and tool list.", "usage": "Enter Help at the collection command prompt."},
+    {"command": "Instr", "description": "Display the program instructions.", "usage": "Enter Instr at the collection command prompt."},
+    {"command": "Home", "description": "Return to the main menu.", "usage": "Enter Home at the collection command prompt."},
+    {"command": "Exit", "description": "Exit the program.", "usage": "Enter Exit at the main menu or collection command prompt."},
+    {"command": "Add", "description": "Add one movie to the current collection and save it.", "usage": "Enter Add, then provide the title, year, genres and rating."},
+    {"command": "Sort", "description": "Display a sorted copy of the collection.", "usage": "Enter Sort, choose title, year or rating, then A for ascending or D for descending."},
+    {"command": "Avg", "description": "Display the average rating of the collection.", "usage": "Enter Avg at the collection command prompt."},
+    {"command": "Top3", "description": "Display the three highest-rated movies and the collection average.", "usage": "Enter Top3 at the collection command prompt."},
+    {"command": "ByGenre", "description": "Display movies matching a genre, ignoring capitalization.", "usage": "Enter ByGenre, then enter a genre."},
+    {"command": "UpRate", "description": "Update a movie's rating and save the collection.", "usage": "Enter UpRate, then enter the movie title and new rating."},
+    {"command": "genStat", "description": "Display average ratings and movie counts by genre.", "usage": "Enter genStat at the collection command prompt."},
+    {"command": "GenCat", "description": "Display movies grouped by primary genre and ordered by rating.", "usage": "Enter GenCat at the collection command prompt."},
+    {"command": "rtlkup", "description": "Look up a movie's rating by title.", "usage": "Enter rtlkup, then enter the title; case, spaces and punctuation are ignored when matching."}
+]

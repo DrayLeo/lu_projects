@@ -1,0 +1,15 @@
+MOVIE COLLECTION MANAGER - INSTRUCTIONS
+
+1. Choose Load Collection to list the JSON files in the project folder and
+   select a collection by its index.
+2. Choose Enter New movie to create a collection. Enter the number of movies,
+   then each movie's title, year, comma-separated genres and numeric rating.
+3. Enter a collection name. The program saves the collection as a JSON file
+   in the project folder and displays it in a table.
+4. At the collection command prompt, enter Help to see the available tools.
+   Add and UpRate save changes to the selected collection. Sort and ByGenre
+   display views without changing the saved collection.
+
+Commands are not case-sensitive. At the collection command prompt, Home
+returns to the main menu and Exit leaves the program. Home or Exit can also
+be entered at the collection index, movie count and collection name prompts.
