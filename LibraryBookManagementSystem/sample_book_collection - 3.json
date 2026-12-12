@@ -1,0 +1,126 @@
+{
+    "name": "Bestselling Books Collection",
+    "books": [
+        {
+            "type": "Book",
+            "title": "The Girl on the Train",
+            "author": "Paula Hawkins",
+            "isbn": "978-1594634024",
+            "year": 2015,
+            "genre": "Psychological Thriller",
+            "available": true,
+            "borrower": null
+        },
+        {
+            "type": "Book",
+            "title": "The Lovely Bones",
+            "author": "Alice Sebold",
+            "isbn": "978-0316168816",
+            "year": 2002,
+            "genre": "Literary Fiction",
+            "available": false,
+            "borrower": "Robert Williams"
+        },
+        {
+            "type": "Book",
+            "title": "The Time Traveler's Wife",
+            "author": "Audrey Niffenegger",
+            "isbn": "978-0156029438",
+            "year": 2003,
+            "genre": "Romance",
+            "available": true,
+            "borrower": null
+        },
+        {
+            "type": "Book",
+            "title": "The Secret Life of Bees",
+            "author": "Sue Monk Kidd",
+            "isbn": "978-0142001745",
+            "year": 2002,
+            "genre": "Historical Fiction",
+            "available": false,
+            "borrower": "Patricia Moore"
+        },
+        {
+            "type": "Book",
+            "title": "The Nightingale",
+            "author": "Kristin Hannah",
+            "isbn": "978-1250080400",
+            "year": 2015,
+            "genre": "Historical Fiction",
+            "available": true,
+            "borrower": null
+        },
+        {
+            "type": "Book",
+            "title": "The Seven Husbands of Evelyn Hugo",
+            "author": "Taylor Jenkins Reid",
+            "isbn": "978-1501161933",
+            "year": 2017,
+            "genre": "Historical Fiction",
+            "available": true,
+            "borrower": null
+        },
+        {
+            "type": "EBook",
+            "title": "Educated",
+            "author": "Tara Westover",
+            "isbn": "978-0399590504",
+            "year": 2018,
+            "genre": "Memoir",
+            "available": true,
+            "borrower": null,
+            "file_format": "EPUB",
+            "file_size_mb": 4.8,
+            "active_downloads": 2
+        },
+        {
+            "type": "EBook",
+            "title": "The Subtle Art of Not Giving a F*ck",
+            "author": "Mark Manson",
+            "isbn": "978-0062457714",
+            "year": 2016,
+            "genre": "Self-Help",
+            "available": true,
+            "borrower": null,
+            "file_format": "PDF",
+            "file_size_mb": 6.5,
+            "active_downloads": 4
+        },
+        {
+            "type": "ReferenceBook",
+            "title": "Guinness World Records 2020",
+            "author": "Guinness World Records",
+            "isbn": "978-1912286836",
+            "year": 2019,
+            "genre": "Reference",
+            "available": false,
+            "borrower": null,
+            "edition": 2020
+        },
+        {
+            "type": "AudioBook",
+            "title": "Born a Crime",
+            "author": "Trevor Noah",
+            "isbn": "978-0399588174",
+            "year": 2016,
+            "genre": "Autobiography",
+            "available": false,
+            "borrower": "Jennifer Adams",
+            "narrator": "Trevor Noah",
+            "duration_hours": 8.7
+        },
+        {
+            "type": "AudioBook",
+            "title": "Greenlights",
+            "author": "Matthew McConaughey",
+            "isbn": "978-0593139134",
+            "year": 2020,
+            "genre": "Memoir",
+            "available": true,
+            "borrower": null,
+            "narrator": "Matthew McConaughey",
+            "duration_hours": 6.7
+        }
+    ]
+}

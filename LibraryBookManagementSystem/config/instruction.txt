@@ -1,0 +1,35 @@
+LIBRARY BOOK MANAGEMENT SYSTEM - INSTRUCTIONS
+
+1. Choose Load Collection to list the JSON files in the project folder, then
+   select a collection by its index.
+2. Choose Create New Book Collection to create a collection. Enter the number
+   of books. For each book, select 1 Normal Book, 2 Ebook, 3 Audio Book or
+   4 Ref book, then enter its title, author, ISBN, year and genre. Ebooks
+   also require a file format and size; audiobooks require a narrator and
+   duration; reference books require an edition.
+3. Enter a collection name. The program saves the collection as a JSON file
+   in the project folder and displays its books in a table.
+4. At the collection command prompt, enter Help to see the commands and their
+   usage. Enter Instr to display these instructions again.
+   Enter Add, select a book type and provide its details to add it to the collection
+   and save it to the JSON file.
+5. Enter ChkOut and select a book by its index. For normal books and
+   audiobooks, enter the borrower's name. If the book is already checked out,
+   the program displays the borrower. Ebooks allow multiple downloads without
+   a borrower name; reference books cannot be checked out.
+6. Enter Return to display checked-out books, then select a displayed index
+   to return a book. Checkout and return changes are saved to the collection.
+7. Enter Sort to display books in title order, or Ava to display only
+   available books. Enter List to restore the full collection display.
+   These views do not change the saved collection order.
+8. Enter Stats to see each book's ISBN, title, author, type and library status,
+   including borrower names and additional details for each special book type.
+9. Enter ISBN to find a book by its exact ISBN, Author to search by part of
+   an author's name, or Genre to find books matching a full genre. Enter
+   Remove and select a displayed book index to remove it and save the change.
+   Enter Report to see catalog totals. Unavailable includes reference books.
+
+Commands are not case-sensitive. At the collection command prompt, Home
+returns to the main menu and Exit leaves the program. Home or Exit can also
+be entered at the collection index and book count prompts. At book selection
+prompts, enter Cancel or Home to cancel the selection.

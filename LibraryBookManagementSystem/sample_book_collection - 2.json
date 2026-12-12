@@ -1,0 +1,126 @@
+{
+  "name": "Modern Library Collection",
+  "books": [
+    {
+      "type": "Book",
+      "title": "The Silent Patient",
+      "author": "Alex Michaelides",
+      "isbn": "978-1250301697",
+      "year": 2019,
+      "genre": "Psychological Thriller",
+      "available": true,
+      "borrower": null
+    },
+    {
+      "type": "Book",
+      "title": "Dune",
+      "author": "Frank Herbert",
+      "isbn": "978-0441172719",
+      "year": 1965,
+      "genre": "Science Fiction",
+      "available": false,
+      "borrower": "Daniel Roberts"
+    },
+    {
+      "type": "Book",
+      "title": "The Midnight Library",
+      "author": "Matt Haig",
+      "isbn": "978-0525559474",
+      "year": 2020,
+      "genre": "Fantasy Fiction",
+      "available": true,
+      "borrower": null
+    },
+    {
+      "type": "Book",
+      "title": "Atomic Habits",
+      "author": "James Clear",
+      "isbn": "978-0735211292",
+      "year": 2018,
+      "genre": "Self-Help",
+      "available": false,
+      "borrower": "Amanda Lewis"
+    },
+    {
+      "type": "Book",
+      "title": "The Martian",
+      "author": "Andy Weir",
+      "isbn": "978-0553418026",
+      "year": 2011,
+      "genre": "Science Fiction",
+      "available": true,
+      "borrower": null
+    },
+    {
+      "type": "Book",
+      "title": "The Psychology of Money",
+      "author": "Morgan Housel",
+      "isbn": "978-0857197689",
+      "year": 2020,
+      "genre": "Personal Finance",
+      "available": true,
+      "borrower": null
+    },
+    {
+      "type": "EBook",
+      "title": "Python Crash Course",
+      "author": "Eric Matthes",
+      "isbn": "978-1593279288",
+      "year": 2019,
+      "genre": "Programming",
+      "available": true,
+      "borrower": null,
+      "file_format": "PDF",
+      "file_size_mb": 18.5,
+      "active_downloads": 3
+    },
+    {
+      "type": "EBook",
+      "title": "Clean Code",
+      "author": "Robert C. Martin",
+      "isbn": "978-0132350884",
+      "year": 2008,
+      "genre": "Software Engineering",
+      "available": true,
+      "borrower": null,
+      "file_format": "EPUB",
+      "file_size_mb": 12.8,
+      "active_downloads": 2
+    },
+    {
+      "type": "ReferenceBook",
+      "title": "Oxford English Dictionary",
+      "author": "Oxford University Press",
+      "isbn": "978-0198611868",
+      "year": 1989,
+      "genre": "Language Reference",
+      "available": true,
+      "borrower": null,
+      "edition": 2
+    },
+    {
+      "type": "AudioBook",
+      "title": "Becoming",
+      "author": "Michelle Obama",
+      "isbn": "978-0525633679",
+      "year": 2018,
+      "genre": "Biography",
+      "available": true,
+      "borrower": null,
+      "narrator": "Michelle Obama",
+      "duration_hours": 19.0
+    },
+    {
+      "type": "AudioBook",
+      "title": "The Hobbit",
+      "author": "J. R. R. Tolkien",
+      "isbn": "978-0007525492",
+      "year": 1937,
+      "genre": "Fantasy",
+      "available": false,
+      "borrower": "Christopher Adams",
+      "narrator": "Rob Inglis",
+      "duration_hours": 11.0
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+[
+    {"command": "List", "description": "Display the full collection in its original order.", "usage": "Enter List at the collection command prompt."},
+    {"command": "Stats", "description": "Display library status and type-specific details for each book.", "usage": "Enter Stats at the collection command prompt."},
+    {"command": "Help", "description": "Display the command and tool list.", "usage": "Enter Help at the collection command prompt."},
+    {"command": "Instr", "description": "Display the program instructions.", "usage": "Enter Instr at the collection command prompt."},
+    {"command": "Home", "description": "Return to the main menu.", "usage": "Enter Home at the collection command prompt."},
+    {"command": "Exit", "description": "Exit the program.", "usage": "Enter Exit at the main menu or collection command prompt."},
+    {"command": "Add", "description": "Add a new book and save the collection.", "usage": "Enter Add, select the book type, then provide its details."},
+    {"command": "Remove", "description": "Remove a book and save the collection.", "usage": "Enter Remove, then select a displayed book index or enter Cancel."},
+    {"command": "ISBN", "description": "Find a book by its exact ISBN.", "usage": "Enter ISBN, then enter the ISBN."},
+    {"command": "Author", "description": "Find books whose author contains the search text.", "usage": "Enter Author, then enter all or part of an author's name."},
+    {"command": "Genre", "description": "Find books matching a genre.", "usage": "Enter Genre, then enter the full genre."},
+    {"command": "Report", "description": "Display collection totals and book type counts.", "usage": "Enter Report at the collection command prompt."},
+    {"command": "ChkOut", "description": "Check out a book or download an ebook.", "usage": "Enter ChkOut and select a book index; enter a borrower name for normal books and audiobooks."},
+    {"command": "Return", "description": "Return a checked-out book.", "usage": "Enter Return, then select a displayed book index."},
+    {"command": "Sort", "description": "Display the collection sorted by title.", "usage": "Enter Sort at the collection command prompt."},
+    {"command": "Ava", "description": "Display available books.", "usage": "Enter Ava at the collection command prompt."}
+]

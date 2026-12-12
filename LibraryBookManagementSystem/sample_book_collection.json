@@ -1,0 +1,136 @@
+{
+  "name": "World Famous Books Collection",
+  "books": [
+    {
+      "type": "Book",
+      "title": "Jane Eyre",
+      "author": "Charlotte Bronte",
+      "isbn": "978-0141441146",
+      "year": 1847,
+      "genre": "Classic Romance",
+      "available": true,
+      "borrower": null
+    },
+    {
+      "type": "Book",
+      "title": "Wuthering Heights",
+      "author": "Emily Bronte",
+      "isbn": "978-0141439556",
+      "year": 1847,
+      "genre": "Gothic Fiction",
+      "available": false,
+      "borrower": "Rebecca Thomas"
+    },
+    {
+      "type": "Book",
+      "title": "The Adventures of Sherlock Holmes",
+      "author": "Arthur Conan Doyle",
+      "isbn": "978-0141034355",
+      "year": 1892,
+      "genre": "Mystery",
+      "available": true,
+      "borrower": null
+    },
+    {
+      "type": "Book",
+      "title": "The Picture of Dorian Gray",
+      "author": "Oscar Wilde",
+      "isbn": "978-0141439570",
+      "year": 1890,
+      "genre": "Gothic Fiction",
+      "available": true,
+      "borrower": null
+    },
+    {
+      "type": "Book",
+      "title": "Fahrenheit 451",
+      "author": "Ray Bradbury",
+      "isbn": "978-1451673319",
+      "year": 1953,
+      "genre": "Dystopian Fiction",
+      "available": false,
+      "borrower": "Anthony Williams"
+    },
+    {
+      "type": "Book",
+      "title": "The Chronicles of Narnia",
+      "author": "C. S. Lewis",
+      "isbn": "978-0066238500",
+      "year": 1950,
+      "genre": "Fantasy",
+      "available": true,
+      "borrower": null
+    },
+    {
+      "type": "Book",
+      "title": "The Little Prince",
+      "author": "Antoine de Saint-Exupery",
+      "isbn": "978-0156012195",
+      "year": 1943,
+      "genre": "Children's Fiction",
+      "available": true,
+      "borrower": null
+    },
+    {
+      "type": "EBook",
+      "title": "Frankenstein",
+      "author": "Mary Shelley",
+      "isbn": "978-0486282114",
+      "year": 1818,
+      "genre": "Gothic Science Fiction",
+      "available": true,
+      "borrower": null,
+      "file_format": "EPUB",
+      "file_size_mb": 2.4,
+      "active_downloads": 3
+    },
+    {
+      "type": "EBook",
+      "title": "Dracula",
+      "author": "Bram Stoker",
+      "isbn": "978-0486411095",
+      "year": 1897,
+      "genre": "Horror",
+      "available": true,
+      "borrower": null,
+      "file_format": "PDF",
+      "file_size_mb": 5.8,
+      "active_downloads": 2
+    },
+    {
+      "type": "ReferenceBook",
+      "title": "Encyclopaedia Britannica",
+      "author": "Encyclopaedia Britannica Editors",
+      "isbn": "978-0852296332",
+      "year": 1994,
+      "genre": "General Knowledge",
+      "available": true,
+      "borrower": null,
+      "edition": 15
+    },
+    {
+      "type": "AudioBook",
+      "title": "Moby Dick",
+      "author": "Herman Melville",
+      "isbn": "978-1503280786",
+      "year": 1851,
+      "genre": "Adventure Fiction",
+      "available": false,
+      "borrower": "Jonathan Miller",
+      "narrator": "Stewart Wills",
+      "duration_hours": 24.5
+    },
+    {
+      "type": "AudioBook",
+      "title": "Alice's Adventures in Wonderland",
+      "author": "Lewis Carroll",
+      "isbn": "978-1503222687",
+      "year": 1865,
+      "genre": "Fantasy",
+      "available": true,
+      "borrower": null,
+      "narrator": "Kara Shallenberg",
+      "duration_hours": 2.8
+    }
+  ]
+}
