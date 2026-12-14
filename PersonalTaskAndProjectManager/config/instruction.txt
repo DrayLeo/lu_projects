@@ -1,0 +1,42 @@
+PERSONAL TASK AND PROJECT TRACKER - INSTRUCTIONS
+
+GETTING STARTED
+Run the program with: python3 task_manager.py
+At the Command prompt, type a command and press Enter. Commands are not
+case-sensitive. Your tasks and projects are saved in tasks.db in the current
+working directory and are available the next time you run the program there.
+
+CREATE A PROJECT
+Enter Addpro. Provide a project name, then a description and due date.
+Only the name is required; press Enter to skip either optional field. Enter
+dates as YYYY-MM-DD, for example 2027-02-12. Enter AllPros to list projects
+and see their IDs.
+
+CREATE A TASK
+Enter AddTask. Provide a title and an optional description. Choose H for High,
+M for Medium, or L for Low priority; press Enter for Medium. Enter an optional
+due date as YYYY-MM-DD. The program then lists projects: enter a project ID to
+assign the task, or press Enter to leave it unassigned. The task starts with
+Pending status. Invalid values are requested again.
+
+VIEW AND MANAGE TASKS
+AllTasks displays all tasks. ByStat asks for P (Pending), G (In Progress), or
+D (Done) and displays matching tasks. ChStat lists tasks, asks for a task ID,
+shows its current status, and asks for the new status using P, G, or D.
+To delete a task, enter Del and select its ID from the list. The displayed
+menu currently labels this tool DelT, but the command to enter is Del.
+
+VIEW PROJECT TASKS AND SUMMARIES
+Enter ByPro, select a project ID from the list, and view its tasks. Enter
+ProSum and select a project ID to see task counts grouped by status. If there
+are no projects, add one with Addpro first.
+
+SEARCH AND EXPORT
+Enter Search and type a keyword to find tasks with matching titles or
+descriptions. Enter Export and provide a filename, such as tasks_export.csv,
+to save tasks and project names to CSV. An existing file with that name is
+overwritten; choose a different filename if you want to keep it.
+
+OTHER COMMANDS
+Help displays command descriptions. Instr displays these instructions. Home
+refreshes the tracker and task list. Exit closes the database and program.

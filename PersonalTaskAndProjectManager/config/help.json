@@ -1,0 +1,17 @@
+[
+    {"command": "Help", "description": "Display the command and tool list.", "usage": "Enter Help at the command prompt."},
+    {"command": "Instr", "description": "Display the program instructions.", "usage": "Enter Instr at the command prompt."},
+    {"command": "Home", "description": "Refresh the tracker display.", "usage": "Enter Home at the command prompt."},
+    {"command": "Exit", "description": "Close the database and exit.", "usage": "Enter Exit at the command prompt."},
+    {"command": "AddTask", "description": "Add a task, optionally assigning it to a project.", "usage": "Enter AddTask and follow the prompts. Leave the project ID blank for no project."},
+    {"command": "AllTasks", "description": "Display all tasks.", "usage": "Enter AllTasks at the command prompt."},
+    {"command": "ByStat", "description": "Display tasks with a selected status.", "usage": "Enter ByStat, then P for Pending, G for In Progress, or D for Done."},
+    {"command": "ChStat", "description": "Change a task's status.", "usage": "Enter ChStat, choose a task ID, and select the new status."},
+    {"command": "Del", "description": "Delete a task.", "usage": "Enter Del, then select a task ID."},
+    {"command": "Addpro", "description": "Add a project.", "usage": "Enter Addpro and provide its name, description, and due date."},
+    {"command": "AllPros", "description": "Display all projects.", "usage": "Enter AllPros at the command prompt."},
+    {"command": "ByPro", "description": "Display tasks belonging to a project.", "usage": "Enter ByPro, then select a project ID."},
+    {"command": "ProSum", "description": "Display task counts by status for a project.", "usage": "Enter ProSum, then select a project ID."},
+    {"command": "Search", "description": "Find tasks by title or description.", "usage": "Enter Search, then provide a keyword."},
+    {"command": "Export", "description": "Export tasks and their project names to CSV.", "usage": "Enter Export, then provide a CSV filename. An existing file with that name will be overwritten."}
+]
