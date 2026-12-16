@@ -1,0 +1,181 @@
+Andray Yagavlk - Assignment 8
+--------------------------------------------------------------------------------------------
+
+Student Record Management System
+Part 1 - Bug Report
+
+############################################################################################
+Bug #:       1
+Type:        Crash
+Line(s):     67-71
+
+Original:   csv_file = open(csv_filename, newline="")
+            csv_reader = csv.DictReader(csv_file)
+            csv_file.close()
+
+            for row in csv_reader:
+
+Fixed:      with open(csv_filename, encoding="utf-8-sig", newline="") as csv_file:
+            csv_reader = csv.DictReader(csv_file)
+            student_records.clear()
+
+            for row in csv_reader:
+
+Symptom:     Option 1 crashes because the CSV reader tries to read a closed file.
+
+Explanation: DictReader reads rows as the loop runs. Putting the reader and the loop
+             inside the with block keeps the file open until reading is complete.
+
+############################################################################################
+Bug #:       2
+Type:        Crash
+Line(s):     149
+
+Original:   print(f"  Student ID    : {found_student['Student_ID']}")
+
+Fixed:      print(f"  Student ID    : {found_student['StudentID']}")
+
+Symptom:     Displaying a successful search raises KeyError for 'Student_ID'.
+
+Explanation: The student dictionary stores the ID under 'StudentID'. Using that
+             exact key lets the program display the matching record.
+
+############################################################################################
+Bug #:       3
+Type:        Logic
+Line(s):     68
+
+Original:   csv_reader = csv.DictReader(csv_file)
+
+Fixed:      csv_reader = csv.DictReader(csv_file)
+            student_records.clear()
+
+Symptom:     Loading the same ten records twice leaves 20 records in memory.
+
+Explanation: Clearing the list before appending rows makes each load replace the
+             previous records.
+
+############################################################################################
+Bug #:       4
+Type:        Logic
+Line(s):     88-89
+
+Original:   print()
+            print(f"Success! {len(student_records)} student record(s) loaded from '{csv_filename}'.")
+
+Fixed:      csv_loaded = True
+            print()
+            print(f"Success! {len(student_records)} student record(s) loaded from '{csv_filename}'.")
+
+Symptom:    Options 2 and 3 report that no data is loaded after a successful load.
+
+Explanation: Setting csv_loaded to True after the CSV loop finishes allows the list
+             and search options to use the loaded data.
+
+############################################################################################
+Bug #:       5
+Type:        Logic
+Line(s):     108-116
+
+Original:   for current_student in student_records:
+                print(
+                    f"{row_number:<5}"
+                    f"{current_student['StudentID']:<12}"
+                    f"{current_student['StudentName']:<22}"
+                    f"{current_student['Major']:<24}"
+                    f"{current_student['GPA']:<6}"
+                    f"{current_student['TotalCredits']}"
+                )
+
+Fixed:     for current_student in student_records:
+                print(
+                    f"{row_number:<5} "
+                    f"{current_student['StudentID']:<12} "
+                    f"{current_student['StudentName']:<22} "
+                    f"{current_student['Major']:<24} "
+                    f"{current_student['GPA']:<6} "
+                    f"{current_student['TotalCredits']}"
+                )
+                row_number += 1
+
+Symptom:     Every record in the table is displayed with row number 1.
+
+Explanation: Increasing row_number once after each printed record gives the rows
+             consecutive numbers starting at 1.
+
+############################################################################################
+Bug #:       6
+Type:        Logic
+Line(s):     135
+
+Original:    while search_index <= len(student_records):
+
+Fixed:       while search_index < len(student_records):
+
+Symptom:     An unsuccessful search can raise IndexError after the final record.
+
+Explanation: Valid indexes run from zero through the list length minus one. Using
+             a strict less-than check prevents the loop from accessing an index
+             equal to the list length.
+
+############################################################################################
+Bug #:       7
+Type:        Logic
+Line(s):     133
+
+Original:    search_index = 0
+
+Fixed:      search_index = 0
+            found_student = None
+
+Symptom:     A search for a missing ID can display the result of an earlier search.
+
+Explanation: Resetting found_student at the start of every search ensures that it
+             stays None unless the current search finds a match.
+
+############################################################################################
+Bug #:       8
+Type:        Logic
+Line(s):     159
+
+Original:   elif menu_choice == 4:
+
+Fixed:      elif menu_choice == "4":
+
+Symptom:    Choosing Option 4 is treated as invalid and the menu repeats.
+
+Explanation: input() returns a string. Comparing the choice with the string "4"
+             allows the exit branch to run.
+
+############################################################################################
+Bug #:       9
+Type:        Subtle
+Line(s):     136
+
+Original:   if student_records[search_index]["StudentID"].upper() == search_id:
+
+Fixed:      record_id = student_records[search_index]["StudentID"].strip().upper()
+                if record_id == search_id.upper():
+
+Symptom:     Searching for s1005 fails to find the record stored as S1005.
+
+Explanation: Converting both IDs to uppercase lets the comparison succeed
+             regardless of the case entered. Stripping the stored ID also
+             handles any surrounding spaces in the CSV.
+
+############################################################################################
+Bug #:       10
+Type:        Subtle
+Line(s):     137-138
+
+Original:   found_student = student_records[search_index]
+                search_index = len(student_records)  - 1      # Force loop to end
+
+Fixed:      found_student = student_records[search_index]
+                break
+
+Symptom:     Searching for the last record, S1010, can keep the loop running forever.
+
+Explanation: Assigning the last index makes the loop check the same row again
+             when the last record matches. Using break ends the loop as soon
+             as a match is found.
